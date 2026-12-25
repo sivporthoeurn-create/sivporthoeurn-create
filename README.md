@@ -13,7 +13,7 @@ I am a CADT student who is developing my digital literacy and artificial intelli
 -Google Scholar: Found reliable academic articles and research papers.
 -Google Docs: Created, edited, and organized documents.
 ## Contact
--LinkedIn: [t.me/THOEURN_SIVPOR]
+-LinkedIn: t.me/THOEURN_SIVPOR
 
 
 
