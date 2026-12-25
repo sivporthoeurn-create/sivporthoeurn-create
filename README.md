@@ -1,16 +1,11 @@
-## Hi there 👋
-
-<!--
-**sivporthoeurn-create/sivporthoeurn-create** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+# My Digital Literacy & AI Porfolio
+## About me 
+One or two sentenses:who you are and what you study.
+## What I learned
+-How to verify AI output
+- (3-5 true bullets from this course)
+- ## Tools I used
+-Zotero:saved and cited sources
+-(one line per tool)
+## Contact
+A professional link only (for example your LinkedIn page).
